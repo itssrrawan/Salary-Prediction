@@ -52,7 +52,7 @@ streamlit run app.py
 - Implementing and evaluating Decision Tree and Random Forest.
 - Participating in Streamlit application development.
   
-### Member: [Jana El-sayed]
+### Member: [Jana El-Sayed]
 - Numerical features analysis and visualization.
 - Numerical features preprocessing.
 - Implementing and evaluating Linear Regression and SVR.
