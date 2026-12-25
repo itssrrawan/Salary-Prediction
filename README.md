@@ -4,15 +4,18 @@
 A Machine Learning project that predicts an employee's annual salary based on personal and professional features.
 
 ## Dataset
-- **File:** `salary_dataset.csv`
+- **Source:** [Kaggle - Job Salary Prediction Dataset](https://www.kaggle.com/datasets/hosan707/job-salary-prediction-dataset/data)
 - **Number of Rows:** 12,180
-- **Target Variable:** `annual_salary_usd`
+- **Target Variable:** `salary`
 
 ## Machine Learning Models
 - Linear Regression
 - Support Vector Regression (SVR)
+- K-Nearest Neighbors (KNN)
 - Decision Tree Regressor
 - Random Forest Regressor
+- AdaBoost Regressor
+- XGBoost Regressor
 
 ## Technologies Used
 - Python
@@ -21,6 +24,7 @@ A Machine Learning project that predicts an employee's annual salary based on pe
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- XGBoost
 - Streamlit
 - Joblib
 
@@ -46,19 +50,24 @@ streamlit run app.py
 
 ## Team Contributions
 
-### Member: [Rawan Wael]
+### Member: Rawan Wael
 - Categorical features analysis and visualization.
 - Categorical features preprocessing.
-- Implementing and evaluating Decision Tree and Random Forest.
+- Hyperparameter tuning for all 7 models.
+- Grid Search Cross-Validation.
+- Tuned models training and evaluation.
 - Participating in Streamlit application development.
-  
-### Member: [Jana El-Sayed]
+
+### Member: Jana El-Sayed
 - Numerical features analysis and visualization.
 - Numerical features preprocessing.
-- Implementing and evaluating Linear Regression and SVR.
+- Baseline model training for all 7 models.
+- Baseline models evaluation.
+- Baseline vs. tuned models comparison.
 - Participating in Streamlit application development.
 
 ### Shared Work
-- Model comparison and final model selection.
+- Final model selection.
 - Testing and integrating the prediction pipeline.
+- Streamlit application development.
 - GitHub repository organization.
