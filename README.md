@@ -5,7 +5,7 @@ A Machine Learning project that predicts an employee's annual salary based on pe
 
 ## Dataset
 - **Source:** [Kaggle - Job Salary Prediction Dataset](https://www.kaggle.com/datasets/hosan707/job-salary-prediction-dataset/data)
-- **Number of Rows:** 12,180
+- **Number of Rows:** 250,000
 - **Target Variable:** `salary`
 
 ## Machine Learning Models
