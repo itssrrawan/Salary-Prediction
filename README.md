@@ -10,7 +10,6 @@ A Machine Learning project that predicts an employee's annual salary based on pe
 
 ## Machine Learning Models
 - Linear Regression
-- Support Vector Regression (SVR)
 - K-Nearest Neighbors (KNN)
 - Decision Tree Regressor
 - Random Forest Regressor
