@@ -10,9 +10,7 @@ A Machine Learning project that predicts an employee's annual salary based on pe
 
 ## Machine Learning Models
 - Linear Regression
-- K-Nearest Neighbors (KNN)
 - Decision Tree Regressor
-- Random Forest Regressor
 - AdaBoost Regressor
 - XGBoost Regressor
 
@@ -52,7 +50,7 @@ streamlit run app.py
 ### Member: Rawan Wael
 - Categorical features analysis and visualization.
 - Categorical features preprocessing.
-- Hyperparameter tuning for all 7 models.
+- Hyperparameter tuning for all 4 models.
 - Grid Search Cross-Validation.
 - Tuned models training and evaluation.
 - Participating in Streamlit application development.
@@ -60,7 +58,7 @@ streamlit run app.py
 ### Member: Jana El-Sayed
 - Numerical features analysis and visualization.
 - Numerical features preprocessing.
-- Baseline model training for all 7 models.
+- Baseline model training for all 4 models.
 - Baseline models evaluation.
 - Baseline vs. tuned models comparison.
 - Participating in Streamlit application development.
